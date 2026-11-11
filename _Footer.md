@@ -1,0 +1,1 @@
+[Duck Share](https://github.com/n1th1n-19/duck-share) · [Issues](https://github.com/n1th1n-19/duck-share/issues) · [Apache License 2.0](https://github.com/n1th1n-19/duck-share/blob/main/LICENSE) · Based on [LocalSend](https://github.com/localsend/localsend) by Tien Do Nam and contributors
